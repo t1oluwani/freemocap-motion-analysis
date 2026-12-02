@@ -12,6 +12,8 @@ This repository holds the motion-capture analysis tooling built around [FreeMoCa
 ---
  
 ## Contents
+
+*Data was committed intentionally for direct inspection and benchmarking without requiring a local setup*
  
 ### Joint analysis
  
